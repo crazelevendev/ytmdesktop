@@ -1,3 +1,7 @@
+> [!NOTE]
+> **Unofficial fork with [ListenBrainz](https://listenbrainz.org) scrobbling.**
+> How to build, install and set it up: **[FORK.md](FORK.md)**. The rest of this README is the official one.
+
 # YouTube Music Desktop App
 ### Now with a Fresh new Codebase 😉
 
