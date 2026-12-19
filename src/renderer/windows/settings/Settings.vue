@@ -2,6 +2,7 @@
 import { ref } from "vue";
 import KeybindInput from "../../components/KeybindInput.vue";
 import YTMDSetting from "../../components/YTMDSetting.vue";
+import ListenBrainzSettings from "./ListenBrainzSettings.vue";
 import { StoreSchema, TrayIconStyle } from "~shared/store/schema";
 import { AuthToken } from "~shared/integrations/companion-server/types";
 import logo from "~assets/icons/ytmd.png";
@@ -616,6 +617,7 @@ function stepLastFMAuth() {
             step="5"
             @change="settingsChanged"
           />
+          <ListenBrainzSettings />
           <YTMDSetting
             v-model="enhancedMediaServiceEnabled"
             type="checkbox"

@@ -52,6 +52,7 @@ contextBridge.exposeInMainWorld("ytmd", {
   getTrueFilePath: (file: File) => webUtils.getPathForFile(file),
 
   lastFMStepAuthenticate: () => ipcRenderer.send("lastfm:authenticate"),
+  listenBrainzValidateToken: async () => await ipcRenderer.invoke("listenbrainz:validateToken"),
 
   processVersions: { electron: process.versions.electron, chrome: process.versions.chrome }
 });

@@ -20,7 +20,8 @@
     "release": "electron-forge release",
     "lint": "oxlint && oxfmt --check",
     "lint:fix": "oxlint --fix && oxfmt --write",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
   },
   "peerDependencies": {
     "electron-winstaller": "^5.4.0"
@@ -44,7 +45,8 @@
     "oxfmt": "^0.41.0",
     "oxlint": "^1.89.0",
     "typescript": "^6.0.3",
-    "vite": "^8.3.5"
+    "vite": "^8.3.5",
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "@fastify/cors": "^11.3.1",

@@ -26,6 +26,9 @@ declare global {
         chrome: string;
       }
 
+      // ListenBrainz specific
+      listenBrainzValidateToken(): Promise<{ checked: boolean; valid: boolean; userName: string | null; error: string | null }>;
+
       // Companion Authorization specific
       sendResult(authorized: boolean);
       getAppName(): string;

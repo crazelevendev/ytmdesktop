@@ -54,6 +54,7 @@ export default class ConfigStore extends Service {
           companionServerCORSWildcardEnabled: true,
           discordPresenceEnabled: false,
           lastFMEnabled: false,
+          listenBrainzEnabled: false,
           enhancedMediaServiceEnabled: true
         },
         shortcuts: {
@@ -79,6 +80,9 @@ export default class ConfigStore extends Service {
         lastfm: {
           sessionKey: null,
           scrobblePercent: 50
+        },
+        listenbrainz: {
+          userToken: null
         },
         developer: {
           enableDevTools: false

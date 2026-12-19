@@ -7,6 +7,7 @@ import CompanionServer from "./integrations/companion-server";
 import CustomCSS from "./integrations/custom-css";
 import DiscordPresence from "./integrations/discord-presence";
 import LastFM from "./integrations/last-fm";
+import ListenBrainz from "./integrations/listenbrainz";
 import NowPlayingNotifications from "./integrations/notifications";
 import VolumeRatio from "./integrations/volume-ratio";
 import EnhancedMediaService from "./integrations/enhanced-media-service";
@@ -104,7 +105,7 @@ integrationManager.on("enable-error", (integration, error) => {
     buttons: ["Okay"]
   });
 });
-integrationManager.createIntegrations([CompanionServer, DiscordPresence, LastFM, NowPlayingNotifications, VolumeRatio, CustomCSS, EnhancedMediaService]);
+integrationManager.createIntegrations([CompanionServer, DiscordPresence, LastFM, ListenBrainz, NowPlayingNotifications, VolumeRatio, CustomCSS, EnhancedMediaService]);
 integrationManager.runHook(IntegrationManagerHook.AppBeforeReady);
 
 let tray: Tray;

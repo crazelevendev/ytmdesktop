@@ -36,6 +36,7 @@ export type StoreSchema = {
     companionServerCORSWildcardEnabled: boolean;
     discordPresenceEnabled: boolean;
     lastFMEnabled: boolean;
+    listenBrainzEnabled: boolean;
     enhancedMediaServiceEnabled: boolean;
   };
   shortcuts: {
@@ -61,6 +62,9 @@ export type StoreSchema = {
   lastfm: {
     sessionKey: string | null;
     scrobblePercent: number;
+  };
+  listenbrainz: {
+    userToken: string | null; // Encrypted with safeStorage (hex)
   };
   developer: {
     enableDevTools: boolean;
@@ -102,4 +106,6 @@ export type MemoryStoreSchema = {
 
   lastFMAuthenticationStep: number;
   lastFMToken: string;
+
+  listenBrainzQueuedListens: number;
 };
